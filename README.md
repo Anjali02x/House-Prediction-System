@@ -2,7 +2,7 @@
 
 An end-to-end machine learning app that predicts house prices in California from property and location features. It has a Streamlit web interface where anyone can enter values and get an estimated price.
 
-**Live app:** (add link after deploying)
+**Live app:** https://house-prediction-system-enuv3bz9sj8yn2gccrbafv.streamlit.app/
 
 ## What it does
 
